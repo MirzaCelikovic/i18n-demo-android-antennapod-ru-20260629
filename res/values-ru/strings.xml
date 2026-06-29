@@ -1,0 +1,349 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Shared strings that are, or can, be shared throughout the UI  -->
+    <string name="general_expand_button">Развернуть</string>
+    <string name="general_collapse_button">Свернуть</string>
+
+    <!-- Activity and fragment titles -->
+    <string name="feed_update_receiver_name">Обновить подписки</string>
+    <string name="statistics_label">Статистика</string>
+    <string name="statistics_label_short">Статист.</string>
+    <string name="add_feed_label">Добавить подкаст</string>
+    <string name="add_feed_label_short">Добавить</string>
+    <string name="episodes_label">Выпуски</string>
+    <string name="episodes_label_short">Выпуски</string>
+    <string name="home_label">Главная</string>
+    <string name="home_label_short">Главная</string>
+    <string name="queue_label">Очередь</string>
+    <string name="queue_label_short">Очередь</string>
+    <string name="inbox_label">Входящие</string>
+    <string name="inbox_label_short">Входящие</string>
+    <string name="favorite_episodes_label">Избранное</string>
+    <string name="favorite_episodes_label_short">Избранное</string>
+    <string name="settings_label">Настройки</string>
+    <string name="downloads_label">Загрузки</string>
+    <string name="downloads_label_short">Загрузки</string>
+    <string name="downloads_log_label">Журнал загрузок</string>
+    <string name="subscriptions_label">Подписки</string>
+    <string name="subscriptions_label_short">Подписки</string>
+    <string name="subscriptions_list_label">Список подписок</string>
+    <string name="cancel_download_label">Отменить загрузку</string>
+    <string name="playback_history_label">История воспроизведения</string>
+    <string name="playback_history_label_short">История</string>
+    <string name="years_statistics_label">Годы</string>
+    <string name="notification_pref_fragment">Уведомления</string>
+    <string name="current_playing_episode">Текущий</string>
+
+    <!-- Google Assistant -->
+    <string name="app_action_not_found">«%1$s» не найдено</string>
+
+    <!-- SwipeActions -->
+    <string name="swipeactions_label">Действия смахивания</string>
+    <string name="swipeactions_summary">Выберите, что происходит при смахивании выпуска в списке</string>
+    <string name="swipe_right">Смахнуть вправо</string>
+    <string name="swipe_left">Смахнуть влево</string>
+    <string name="enable_swipeactions">Включить действия смахивания для этого экрана</string>
+    <string name="change_setting">Изменить</string>
+    <string name="individual_subscription">Отдельная подписка</string>
+
+    <!-- Statistics fragment -->
+    <string name="statistics_include_marked">Учитывать длительность выпусков, которые просто отмечены как прослушанные</string>
+    <string name="statistics_speed_not_counted">Примечание: скорость воспроизведения никогда не учитывается.</string>
+    <string name="statistics_from">С</string>
+    <string name="statistics_to">По</string>
+    <string name="statistics_today">Сегодня</string>
+    <string name="statistics_filter_all_time">За всё время</string>
+    <string name="statistics_filter_past_year">За прошлый год</string>
+    <string name="statistics_reset_data">Сбросить данные статистики</string>
+    <string name="statistics_reset_data_msg">Это сотрёт историю длительности воспроизведения для всех выпусков. Вы уверены, что хотите продолжить?</string>
+    <string name="statistics_counting_range">Прослушано с %1$s по %2$s</string>
+    <string name="statistics_counting_total">Прослушано всего</string>
+
+    <!-- Home fragment -->
+    <string name="home_surprise_title">Удивите меня</string>
+    <string name="home_classics_title">Проверьте свою классику</string>
+    <string name="home_continue_title">Продолжить прослушивание</string>
+    <string name="home_new_title">Посмотрите, что нового</string>
+    <string name="home_downloads_title">Управление загрузками</string>
+    <string name="home_no_recent_unplayed_episodes_text">Вы уже прослушали все недавние выпуски. Здесь нечем вас удивить ;)</string>
+    <string name="home_continue_empty_text">Вы можете добавить выпуски, загрузив их или удержав на них палец и выбрав «Добавить в очередь».</string>
+    <string name="home_new_empty_text">Новые выпуски появятся здесь. Затем вы сможете решить, интересны ли они вам.</string>
+    <string name="home_downloads_empty_text">Вы можете загрузить любой выпуск, чтобы слушать его офлайн.</string>
+    <string name="home_welcome_title">Добро пожаловать в AntennaPod!</string>
+    <string name="home_welcome_text">Вы ещё не подписаны ни на один подкаст. Откройте меню, чтобы добавить подкаст.</string>
+    <string name="notification_permission_denied">Вы отклонили разрешение.</string>
+    <string name="configure_home">Настроить главный экран</string>
+    <string name="section_hidden">Скрыто</string>
+    <string name="section_shown">Показано</string>
+
+
+    <!-- Download Statistics fragment -->
+    <plurals name="total_size_downloaded_podcasts">
+        <item quantity="one">Общий размер %d выпуска на устройстве</item>
+        <item quantity="few">Общий размер %d выпусков на устройстве</item>
+        <item quantity="many">Общий размер %d выпусков на устройстве</item>
+        <item quantity="other">Общий размер %d выпусков на устройстве</item>
+    </plurals>
+
+    <!-- Main activity -->
+    <string name="drawer_open">Открыть меню</string>
+    <string name="drawer_close">Закрыть меню</string>
+    <string name="drawer_preferences">Настройки панели</string>
+    <string name="drawer_feed_order_unplayed_episodes">Сортировать по счётчику</string>
+    <string name="drawer_feed_order_alphabetical">Сортировать по алфавиту</string>
+    <string name="drawer_feed_order_last_update">Сортировать по дате публикации</string>
+    <string name="drawer_feed_order_most_played">Сортировать по числу прослушанных выпусков</string>
+    <string name="drawer_feed_counter_inbox">Число выпусков во входящих</string>
+    <string name="drawer_feed_counter_unplayed">Число непрослушанных выпусков</string>
+    <string name="drawer_feed_counter_downloaded">Число загруженных выпусков</string>
+    <string name="drawer_feed_counter_downloaded_unplayed">Число загруженных и непрослушанных выпусков</string>
+    <string name="drawer_feed_counter_none">Нет</string>
+
+    <!-- Bug report activity -->
+    <string name="log_file_share_exception">Совместимые приложения не найдены</string>
+    <string name="export_logs_menu_title">Экспортировать подробные журналы</string>
+    <string name="confirm_export_log_dialog_message">Подробные журналы могут содержать конфиденциальную информацию, например список ваших подписок</string>
+
+    <!-- Webview actions -->
+    <string name="open_in_browser_label">Открыть в браузере</string>
+    <string name="copy_url_label">Копировать URL</string>
+    <string name="share_url_label">Поделиться URL</string>
+    <string name="go_to_position_label">Перейти к этой позиции</string>
+
+    <!-- Playback history -->
+    <string name="clear_history_label">Очистить историю</string>
+    <string name="clear_playback_history_msg">Это очистит всю историю воспроизведения. Вы уверены, что хотите продолжить?</string>
+    <string name="remove_history_label">Удалить из истории</string>
+    <string name="removed_history_label">Удалено из истории</string>
+
+    <!-- Other -->
+    <string name="confirm_label">Подтвердить</string>
+    <string name="cancel_label">Отмена</string>
+    <string name="yes">Да</string>
+    <string name="no">Нет</string>
+    <string name="enabled">Включено</string>
+    <string name="disabled">Отключено</string>
+    <string name="reset">Сбросить</string>
+    <string name="global_default">Глобальное по умолчанию</string>
+    <string name="global_default_with_value">Глобальное по умолчанию (%1$s)</string>
+    <string name="url_label">URL</string>
+    <string name="support_funding_label">Поддержать</string>
+    <string name="support_podcast">Поддержать этот подкаст</string>
+    <string name="error_label">Ошибка</string>
+    <string name="error_msg_prefix">Произошла ошибка:</string>
+    <string name="refresh_label">Обновить</string>
+    <string name="chapters_label">Главы</string>
+    <string name="no_chapters_label">Нет глав</string>
+    <string name="chapter_duration">Длительность: %1$s</string>
+    <string name="description_label">Описание</string>
+    <string name="shownotes_label">Заметки к выпуску</string>
+    <string name="shownotes_contentdescription">смахните вверх, чтобы прочитать заметки к выпуску</string>
+    <string name="close_label">Закрыть</string>
+    <string name="retry_label">Повторить</string>
+    <string name="auto_download_label">Включить в автозагрузки</string>
+    <string name="feed_volume_adapdation">Адаптация громкости</string>
+    <string name="feed_volume_adaptation_summary">Увеличить или уменьшить громкость для выпусков этого подкаста: %1$s</string>
+    <string name="feed_volume_reduction_off">Без адаптации</string>
+    <string name="feed_volume_reduction_light">Лёгкое уменьшение</string>
+    <string name="feed_volume_reduction_heavy">Сильное уменьшение</string>
+    <string name="feed_volume_boost_light">Лёгкое усиление</string>
+    <string name="feed_volume_boost_medium">Среднее усиление</string>
+    <string name="feed_volume_boost_heavy">Сильное усиление</string>
+    <string name="feed_auto_download_always">Всегда</string>
+    <string name="feed_auto_download_never">Никогда</string>
+    <string name="feed_new_episodes_action_add_to_inbox">Добавить во входящие</string>
+    <string name="feed_new_episodes_action_add_to_queue">Добавить в очередь</string>
+    <string name="feed_new_episodes_action_nothing">Ничего</string>
+    <string name="feed_new_episodes_action_summary_autodownload">Автоматическая загрузка включена. Выпуски добавляются во входящие, а затем перемещаются в очередь после загрузки.</string>
+    <string name="feed_new_episodes_action_snackbar">Нельзя изменить, когда включена автоматическая загрузка.</string>
+    <string name="episode_cleanup_never">Никогда</string>
+    <string name="episode_cleanup_except_favorite_removal">Когда не в избранном</string>
+    <string name="episode_cleanup_queue_removal">Когда не в очереди</string>
+    <string name="episode_cleanup_after_listening">После завершения</string>
+    <plurals name="episode_cleanup_hours_after_listening">
+        <item quantity="one">Через %d час после завершения</item>
+        <item quantity="few">Через %d часа после завершения</item>
+        <item quantity="many">Через %d часов после завершения</item>
+        <item quantity="other">Через %d часов после завершения</item>
+    </plurals>
+    <plurals name="episode_cleanup_days_after_listening">
+        <item quantity="one">Через %d день после завершения</item>
+        <item quantity="few">Через %d дня после завершения</item>
+        <item quantity="many">Через %d дней после завершения</item>
+        <item quantity="other">Через %d дней после завершения</item>
+    </plurals>
+    <plurals name="num_selected_label">
+        <item quantity="one">Выбрано %1$d/%2$d</item>
+        <item quantity="few">Выбрано %1$d/%2$d</item>
+        <item quantity="many">Выбрано %1$d/%2$d</item>
+        <item quantity="other">Выбрано %1$d/%2$d</item>
+    </plurals>
+    <plurals name="num_episodes">
+        <item quantity="one">%d выпуск</item>
+        <item quantity="few">%d выпуска</item>
+        <item quantity="many">%d выпусков</item>
+        <item quantity="other">%d выпусков</item>
+    </plurals>
+    <plurals name="num_subscriptions">
+        <item quantity="one">%d подписка</item>
+        <item quantity="few">%d подписки</item>
+        <item quantity="many">%d подписок</item>
+        <item quantity="other">%d подписок</item>
+    </plurals>
+    <string name="episode_notification">Уведомления о выпусках</string>
+    <string name="episode_notification_summary">Показывать уведомление при выходе нового выпуска</string>
+    <plurals name="new_episode_notification_message">
+        <item quantity="one">У %2$s новый выпуск</item>
+        <item quantity="few">У %2$s %1$d новых выпуска</item>
+        <item quantity="many">У %2$s %1$d новых выпусков</item>
+        <item quantity="other">У %2$s %1$d новых выпусков</item>
+    </plurals>
+    <plurals name="new_episode_notification_title">
+        <item quantity="one">Новый выпуск</item>
+        <item quantity="few">Новые выпуски</item>
+        <item quantity="many">Новые выпуски</item>
+        <item quantity="other">Новые выпуски</item>
+    </plurals>
+    <string name="new_episode_notification_group_text">В ваших подписках есть новые выпуски.</string>
+
+    <!-- Actions on feeds -->
+    <string name="remove_all_inbox_label">Удалить всё из входящих</string>
+    <string name="removed_all_inbox_msg">Всё удалено из входящих</string>
+    <string name="remove_all_inbox_confirmation_msg">Пожалуйста, подтвердите, что хотите удалить всё из входящих.</string>
+    <string name="multi_select_mark_played_confirmation">Пожалуйста, подтвердите, что хотите отметить все выбранные элементы как прослушанные.</string>
+    <string name="multi_select_mark_unplayed_confirmation">Пожалуйста, подтвердите, что хотите отметить все выбранные элементы как непрослушанные.</string>
+    <string name="show_info_label">Показать информацию</string>
+    <string name="show_feed_settings_label">Показать настройки подкаста</string>
+    <string name="feed_settings_label">Настройки подкаста</string>
+    <string name="rename_feed_label">Переименовать</string>
+    <string name="archive_feed_label_verb">Архивировать</string>
+    <string name="archive_feed_label_noun">Архив</string>
+    <string name="restore_archive_label">Восстановить</string>
+    <string name="remove_archive_feed_label">Отписаться / архивировать</string>
+    <string name="remove_restore_feed_label">Отписаться / восстановить</string>
+    <string name="remove_feed_label">Отписаться</string>
+    <string name="share_label">Поделиться</string>
+    <string name="share_file_label">Поделиться файлом</string>
+    <string name="feed_delete_explanation_delete">Отписка удаляет подписку, включая все её выпуски, загрузки, историю воспроизведения и статистику.</string>
+    <string name="feed_delete_explanation_archive">Архивирование скрывает подписку из списка и прекращает поиск новых выпусков. Загрузки, статистика и состояние воспроизведения сохраняются.</string>
+    <string name="archiving_podcast_progress">Архивирование подкаста %1$d из %2$d…</string>
+    <string name="restoring_podcast_progress">Восстановление подкаста %1$d из %2$d…</string>
+    <string name="deleting_podcast_progress">Отписка от подкаста %1$d из %2$d…</string>
+    <string name="load_complete_feed">Обновить подкаст полностью</string>
+    <string name="multi_select">Множественный выбор</string>
+    <string name="select_all_above">Выбрать всё выше</string>
+    <string name="select_all_below">Выбрать всё ниже</string>
+    <string name="multi_select_started_talkback">Действия множественного выбора показаны внизу</string>
+    <string name="filtered_label">Отфильтровано</string>
+    <string name="refresh_failed_msg">Последнее обновление не удалось. Нажмите, чтобы посмотреть подробности.</string>
+    <string name="please_wait_before_refreshing">Пожалуйста, подождите некоторое время перед повторным обновлением подкастов.</string>
+    <string name="open_podcast">Открыть подкаст</string>
+    <string name="please_wait_for_data">Пожалуйста, подождите, пока данные загрузятся</string>
+    <string name="updates_disabled_label">Обновления отключены</string>
+    <plurals name="updated_feeds_batch_label">
+        <item quantity="one">%d подписка обновлена.</item>
+        <item quantity="few">%d подписки обновлено.</item>
+        <item quantity="many">%d подписок обновлено.</item>
+        <item quantity="other">%d подписок обновлено.</item>
+    </plurals>
+    <string name="edit_tags">Изменить метки</string>
+    <string name="add_tag">Добавить метку</string>
+    <string name="rename_tag_label">Переименовать метку</string>
+    <string name="delete_tag_label">Удалить метку</string>
+    <string name="delete_tag_confirmation">Пожалуйста, подтвердите, что хотите удалить метку «%1$s».</string>
+    <string name="confirm_mobile_feed_refresh_dialog_message">Обновление подкастов через мобильное соединение для передачи данных отключено в настройках.\n\nВсё равно обновить?</string>
+    <string name="confirm_mobile_feed_refresh_dialog_message_vpn">Ваше приложение VPN выдаёт себя за мобильную сеть (соединение с учётом трафика). Обновление подкастов через мобильное соединение для передачи данных отключено в настройках.\n\nВсё равно обновить? Если хотите устранить эту проблему, свяжитесь с создателями вашего приложения VPN.</string>
+    <string name="delete_downloads_played">Удалить прослушанные</string>
+    <string name="delete_downloads_played_confirmation">Пожалуйста, подтвердите, что хотите удалить все прослушанные загрузки.</string>
+
+    <!-- actions on feeditems -->
+    <string name="download_label">Загрузить</string>
+    <plurals name="downloading_episodes_message">
+        <item quantity="one">Загрузка %d выпуска.</item>
+        <item quantity="few">Загрузка %d выпусков.</item>
+        <item quantity="many">Загрузка %d выпусков.</item>
+        <item quantity="other">Загрузка %d выпусков.</item>
+    </plurals>
+    <string name="play_label">Воспроизвести</string>
+    <string name="pause_label">Пауза</string>
+    <string name="stream_label">Потоково</string>
+    <string name="delete_label">Удалить</string>
+    <plurals name="deleted_episode_message">
+        <item quantity="one">Удалён %d загруженный выпуск.</item>
+        <item quantity="few">Удалено %d загруженных выпуска.</item>
+        <item quantity="many">Удалено %d загруженных выпусков.</item>
+        <item quantity="other">Удалено %d загруженных выпусков.</item>
+    </plurals>
+    <string name="remove_inbox_label">Удалить из входящих</string>
+    <string name="removed_from_inbox_message">Удалено из входящих</string>
+    <string name="mark_as_played_label">Отметить как прослушанное</string>
+    <string name="toggle_played_label">Переключить состояние прослушивания</string>
+    <string name="mark_read_no_media_label">Отметить как прочитанное</string>
+    <string name="play_this_to_seek_position_message">Чтобы перейти к позициям, нужно воспроизвести выпуск</string>
+    <plurals name="marked_as_played_message">
+        <item quantity="one">%d выпуск отмечен как прослушанный.</item>
+        <item quantity="few">%d выпуска отмечено как прослушанные.</item>
+        <item quantity="many">%d выпусков отмечено как прослушанные.</item>
+        <item quantity="other">%d выпусков отмечено как прослушанные.</item>
+    </plurals>
+    <string name="mark_as_unplayed_label">Отметить как непрослушанное</string>
+    <string name="mark_unread_label_no_media">Отметить как непрочитанное</string>
+    <plurals name="marked_as_unplayed_message">
+        <item quantity="one">%d выпуск отмечен как непрослушанный.</item>
+        <item quantity="few">%d выпуска отмечено как непрослушанные.</item>
+        <item quantity="many">%d выпусков отмечено как непрослушанные.</item>
+        <item quantity="other">%d выпусков отмечено как непрослушанные.</item>
+    </plurals>
+    <string name="add_to_queue_label">Добавить в очередь</string>
+    <plurals name="added_to_queue_message">
+        <item quantity="one">%d выпуск добавлен в очередь.</item>
+        <item quantity="few">%d выпуска добавлено в очередь.</item>
+        <item quantity="many">%d выпусков добавлено в очередь.</item>
+        <item quantity="other">%d выпусков добавлено в очередь.</item>
+    </plurals>
+    <string name="remove_from_queue_label">Удалить из очереди</string>
+    <plurals name="removed_from_queue_message">
+        <item quantity="one">%d выпуск удалён из очереди.</item>
+        <item quantity="few">%d выпуска удалено из очереди.</item>
+        <item quantity="many">%d выпусков удалено из очереди.</item>
+        <item quantity="other">%d выпусков удалено из очереди.</item>
+    </plurals>
+    <plurals name="removed_from_inbox_batch_label">
+        <item quantity="one">%d выпуск удалён из входящих.</item>
+        <item quantity="few">%d выпуска удалено из входящих.</item>
+        <item quantity="many">%d выпусков удалено из входящих.</item>
+        <item quantity="other">%d выпусков удалено из входящих.</item>
+    </plurals>
+    <string name="add_to_favorite_label">Добавить в избранное</string>
+    <plurals name="added_to_favorites_message">
+        <item quantity="one">%d выпуск добавлен в избранное.</item>
+        <item quantity="few">%d выпуска добавлено в избранное.</item>
+        <item quantity="many">%d выпусков добавлено в избранное.</item>
+        <item quantity="other">%d выпусков добавлено в избранное.</item>
+    </plurals>
+    <string name="remove_from_favorite_label">Удалить из избранного</string>
+    <plurals name="removed_from_favorites_message">
+        <item quantity="one">%d выпуск удалён из избранного.</item>
+        <item quantity="few">%d выпуска удалено из избранного.</item>
+        <item quantity="many">%d выпусков удалено из избранного.</item>
+        <item quantity="other">%d выпусков удалено из избранного.</item>
+    </plurals>
+    <string name="show_transcript">Показать расшифровку</string>
+    <string name="transcript">Расшифровка</string>
+    <string name="transcript_follow_audio_label">Следовать за аудио</string>
+    <string name="no_transcript_label">Нет расшифровки</string>
+    <string name="visit_website_label">Перейти на сайт</string>
+    <string name="visit_social_interact_label">Показать комментарии</string>
+    <string name="visit_social_interact_confirm_dialog_title">Вы покидаете AntennaPod</string>
+    <string name="visit_social_interact_confirm_dialog_message">Пожалуйста, убедитесь, что вы доверяете сайту «%1$s».</string>
+    <string name="skip_episode_label">Пропустить выпуск</string>
+    <string name="reset_playback_position_label">Сбросить позицию воспроизведения</string>
+    <plurals name="reset_position_message">
+        <item quantity="one">Позиция %d выпуска сброшена.</item>
+        <item quantity="few">Позиции %d выпусков сброшены.</item>
+        <item quantity="many">Позиции %d выпусков сброшены.</item>
+        <item quantity="other">Позиции %d выпусков сброшены.</item>
+    </plurals>
+    <string name="no_items_selected_message">Ничего не выбрано</string>
+    <string name="delete_local_feed_confirmation_dialog_message">Удаление убирает выпуск из AntennaPod и удаляет медиафайл из хранилища вашего устройства. Его нельзя будет загрузить снова через AntennaPod.</string>
+</resources>
